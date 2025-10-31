@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="contact-form.css">
+</head>
+<body>
+    <div class="contact-container">
+        <div class="contact-card">
+            <!-- Header Section -->
+            <div class="contact-header">
+                <div class="header-icon">
+                    <span class="icon">✉</span>
+                </div>
+                <h1 class="contact-title">Get In Touch</h1>
+                <p class="contact-subtitle">We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+            </div>
+
+            <!-- Contact Info Cards -->
+            <div class="contact-info-grid">
+                <div class="info-card">
+                    <div class="info-icon">
+                        <span class="icon">📧</span>
+                    </div>
+                    <div class="info-content">
+                        <h3 class="info-title">Email</h3>
+                        <p class="info-text">hello@company.com</p>
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <div class="info-icon">
+                        <span class="icon">📞</span>
+                    </div>
+                    <div class="info-content">
+                        <h3 class="info-title">Phone</h3>
+                        <p class="info-text">+1 (555) 123-4567</p>
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <div class="info-icon">
+                        <span class="icon">📍</span>
+                    </div>
+                    <div class="info-content">
+                        <h3 class="info-title">Address</h3>
+                        <p class="info-text">123 Business St, City, State 12345</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <form class="contact-form" action="#" method="POST">
+                <div class="form-section">
+                    <h2 class="form-title">Send us a Message</h2>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName" class="form-label">
+                                <span class="label-icon">👤</span>
+                                First Name
+                            </label>
+                            <input 
+                                type="text" 
+                                id="firstName" 
+                                name="firstName" 
+                                class="form-input" 
+                                placeholder="Enter your first name"
+                                required
+                            >
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="lastName" class="form-label">
+                                <span class="label-icon">👤</span>
+                                Last Name
+                            </label>
+                            <input 
+                                type="text" 
+                                id="lastName" 
+                                name="lastName" 
+                                class="form-input" 
+                                placeholder="Enter your last name"
+                                required
+                            >
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email" class="form-label">
+                                <span class="label-icon">📧</span>
+                                Email Address
+                            </label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                class="form-input" 
+                                placeholder="Enter your email address"
+                                required
+                            >
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone" class="form-label">
+                                <span class="label-icon">📞</span>
+                                Phone Number
+                            </label>
+                            <input 
+                                type="tel" 
+                                id="phone" 
+                                name="phone" 
+                                class="form-input" 
+                                placeholder="Enter your phone number"
+                            >
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject" class="form-label">
+                            <span class="label-icon">📝</span>
+                            Subject
+                        </label>
+                        <select id="subject" name="subject" class="form-select" required>
+                            <option value="">Select a subject</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="support">Technical Support</option>
+                            <option value="sales">Sales Question</option>
+                            <option value="partnership">Partnership</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message" class="form-label">
+                            <span class="label-icon">💬</span>
+                            Message
+                        </label>
+                        <textarea 
+                            id="message" 
+                            name="message" 
+                            class="form-textarea" 
+                            placeholder="Tell us more about your inquiry..."
+                            rows="5"
+                            maxlength="500"
+                            required
+                        ></textarea>
+                        <div class="character-count">
+                            <span id="charCount">0</span>/500 characters
+                        </div>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="form-checkbox" required>
+                            <span class="checkbox-custom"></span>
+                            <span class="checkbox-text">
+                                I agree to the <a href="#" class="form-link">Terms of Service</a> and 
+                                <a href="#" class="form-link">Privacy Policy</a>
+                            </span>
+                        </label>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="form-checkbox">
+                            <span class="checkbox-custom"></span>
+                            <span class="checkbox-text">
+                                Subscribe to our newsletter for updates and news
+                            </span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">
+                        <span class="btn-icon">📤</span>
+                        Send Message
+                    </button>
+                    <button type="reset" class="btn btn-secondary">
+                        <span class="btn-icon">🔄</span>
+                        Reset Form
+                    </button>
+                </div>
+            </form>
+
+            <!-- Success Message (Hidden by default) -->
+            <div class="success-message" id="successMessage">
+                <div class="success-icon">✅</div>
+                <h3 class="success-title">Message Sent Successfully!</h3>
+                <p class="success-text">Thank you for contacting us. We'll get back to you within 24 hours.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Character counter for textarea
+        const textarea = document.getElementById('message');
+        const charCount = document.getElementById('charCount');
+        
+        textarea.addEventListener('input', function() {
+            const count = this.value.length;
+            charCount.textContent = count;
+            
+            if (count > 450) {
+                charCount.style.color = '#dc2626';
+            } else if (count > 400) {
+                charCount.style.color = '#f59e0b';
+            } else {
+                charCount.style.color = '#6366f1';
+            }
+        });
+
+        // Form submission -> POST to backend that creates a Linear issue
+        const form = document.querySelector('.contact-form');
+        const submitBtn = form.querySelector('.btn.btn-primary');
+        const resetBtn = form.querySelector('.btn.btn-secondary');
+
+        form.addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            // Collect form data
+            const payload = {
+                firstName: document.getElementById('firstName').value.trim(),
+                lastName: document.getElementById('lastName').value.trim(),
+                email: document.getElementById('email').value.trim(),
+                phone: document.getElementById('phone').value.trim(),
+                subject: document.getElementById('subject').value,
+                message: document.getElementById('message').value.trim(),
+            };
+
+            // Basic guard
+            if (!payload.subject) {
+                alert('Please select a subject.');
+                return;
+            }
+
+            // UI state
+            const originalText = submitBtn.innerHTML;
+            submitBtn.disabled = true;
+            resetBtn.disabled = true;
+            submitBtn.innerHTML = '<span class="btn-icon">⏳</span>Sending...';
+
+            try {
+                const res = await fetch('/api/linear/issue', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!res.ok) {
+                    const err = await res.json().catch(() => ({}));
+                    throw new Error(err.message || `Request failed (${res.status})`);
+                }
+
+                const data = await res.json();
+
+                // Hide form and show success message
+                form.style.display = 'none';
+                const success = document.getElementById('successMessage');
+                success.style.display = 'block';
+
+                // Optionally, show created Linear issue URL in console
+                if (data?.issue?.url) console.log('Linear issue created:', data.issue.url);
+
+                // Reset after 5 seconds (demo)
+                setTimeout(() => {
+                    form.style.display = 'block';
+                    success.style.display = 'none';
+                    form.reset();
+                    charCount.textContent = '0';
+                    charCount.style.color = '#6366f1';
+                }, 5000);
+            } catch (error) {
+                console.error(error);
+                alert(`Failed to send. ${error.message}`);
+            } finally {
+                submitBtn.disabled = false;
+                resetBtn.disabled = false;
+                submitBtn.innerHTML = originalText;
+            }
+        });
+    </script>
+</body>
+</html>
